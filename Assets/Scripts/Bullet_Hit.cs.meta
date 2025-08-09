@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 7b0bdc1b3c6145949b8572f402fbe60d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Hitsound: {fileID: 8300000, guid: 86b3f8e5a55251a4d96aef407d5a0383, type: 3}
+  - rbbullet: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 9edc81d37aa8e914f90c071cc77737b1
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - rbZombie: {instanceID: 0}
+  - oof: {fileID: 8300000, guid: 86b3f8e5a55251a4d96aef407d5a0383, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
